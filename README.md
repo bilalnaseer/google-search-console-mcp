@@ -12,6 +12,12 @@ Talk to your [Google Search Console](https://search.google.com/search-console/ab
 > *"Are my top 10 pages indexed?"*
 > *"Compare January with February and tell me what changed."*
 
+## Video walkthrough
+
+[![Watch the video walkthrough](https://img.youtube.com/vi/7O84pKhSWSI/maxresdefault.jpg)](https://youtu.be/7O84pKhSWSI)
+
+▶️ [Watch on YouTube](https://youtu.be/7O84pKhSWSI)
+
 **Jump to:** [Setup](#setup) · [Tools](#tools) · [Settings](#settings) · [Example prompts](#example-prompts) · [Troubleshooting](#troubleshooting) · [Docker & remote](#docker--remote)
 
 ---
